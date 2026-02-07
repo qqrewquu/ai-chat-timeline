@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "AI Chat Timeline | ChatGPT, Gemini Chat Navigator"
+  },
+  "extensionDescription": {
+    "message": "Sidebar navigation for ChatGPT and Gemini conversations. Quickly jump to any message in long chats."
+  }
+}

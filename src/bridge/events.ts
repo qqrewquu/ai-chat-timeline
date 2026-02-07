@@ -1,0 +1,5 @@
+export const MESSAGE_EVENT = 'chat-nav-messages'
+export const CODE_EVENT = 'chat-nav-code-blocks'
+export const NAV_EVENT = 'chat-nav-navigation'
+export const TURN_EVENT = 'chat-nav-turns'
+export const COLLAPSE_EVENT = 'chat-nav-collapse'
